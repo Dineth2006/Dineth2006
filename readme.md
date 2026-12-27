@@ -61,6 +61,11 @@ IT undergraduate at **SLIIT**, specialising in **Artificial Intelligence**. I st
   <img src="https://streak-stats.demolab.com/?user=Dineth2006&hide_border=true&background=FFFFFF&ring=D5321F&fire=D5321F&currStreakLabel=D5321F&stroke=C4CCD4&currStreakNum=1F2328&sideNums=1F2328&sideLabels=59636E&dates=59636E" alt="GitHub contribution streak">
 </picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/trophies-dark.svg">
+  <img src="assets/trophies-light.svg" alt="GitHub trophies for languages, repositories, experience, stars, commits, followers and pull requests">
+</picture>
+
 ### Say hi
 
 Want to talk about AI agents, a project, 3D or games? Email is the best way to reach me, and on Discord I'm `dineth_indusara`. I'm also learning Japanese little by little, so こんにちは works too.
