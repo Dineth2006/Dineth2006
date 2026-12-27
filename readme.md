@@ -1,25 +1,52 @@
-# 💫 About Me:
-I'm a student at MRCM<br>I'm a Graphic designer and Website developer<br><br>🌱 I’m currently learning UnrealEngine<br><br>🤝 I’m looking for help with UnrealEngine<br><br>📫 How to reach me rhbdinethindusara@gmail.com
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg"><img src="assets/name-light.svg" width="100%" alt="Dineth Indusara"></picture>
 
+IT undergraduate at **SLIIT**, specialising in **Artificial Intelligence**. I started in graphic design, moved into code, then 3D and Unreal Engine. Now I'm learning to build AI agents that work together toward one goal.
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/dineth_indusara) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dnitro_21) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/rhbdineth) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/u/Dineth-Indusara) [![Twitch](https://img.shields.io/badge/Twitch-%239146FF.svg?logo=Twitch&logoColor=white)](https://twitch.tv/dineth_indusara) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Rhbdineth) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@r.h.b.dinethindusara8797) [![Codepen](https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/@Dineth2006) 
+### Projects
 
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![MUI](https://img.shields.io/badge/MUI-%230081CB.svg?style=for-the-badge&logo=mui&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Socket.io](https://img.shields.io/badge/Socket.io-black?style=for-the-badge&logo=socket.io&badgeColor=010101) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![Adobe Creative Cloud](https://img.shields.io/badge/Adobe%20Creative%20Cloud-DA1F26.svg?style=for-the-badge&logo=Adobe%20Creative%20Cloud&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Dineth2006&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Dineth2006&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Dineth2006&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://github.com/Dineth2006/grabit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/grabit-dark.svg"><img src="assets/projects/grabit-light.svg" width="400" alt="GrabIt: download manager for Windows and Linux"></picture></a>
+<a href="https://github.com/Dineth2006/project-wayline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/wayline-dark.svg"><img src="assets/projects/wayline-light.svg" width="400" alt="Wayline: live bus tracking for a whole fleet"></picture></a>
+<a href="https://github.com/Dineth2006/cv-guestures"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/gesture-control-dark.svg"><img src="assets/projects/gesture-control-light.svg" width="400" alt="Gesture Control: use your PC with just your hand and a webcam"></picture></a>
+<a href="https://github.com/Dineth2006/citycats-imposter-game"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects/imposter-game-dark.svg"><img src="assets/projects/imposter-game-light.svg" width="400" alt="Imposter Game: multiplayer party game in the browser"></picture></a>
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Dineth2006&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+**Try them:** [Wayline live](https://project-wayline.vercel.app) · [Play Imposter Game](https://citycats-imposter-game.vercel.app) · [Download GrabIt](https://github.com/Dineth2006/grabit/releases/latest)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<sub>Wayline was a group project. I built the whole web platform, and my teammates built the IoT hardware.</sub>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Dineth2006&limit=5&theme=dark&combine_all_yearly_contributions=true)
+### Toolbox
 
----
-[![](https://visitcount.itsvg.in/api?id=Dineth2006&icon=0&color=0)](https://visitcount.itsvg.in)
+**Code**<br>
+<img src="https://skillicons.dev/icons?i=py,cpp,ts,js,html,css,react,nextjs,nodejs,express,tailwind,sass&perline=12" alt="Python, C++, TypeScript, JavaScript, HTML, CSS, React, Next.js, Node.js, Express, Tailwind CSS, Sass">
+
+**Design and 3D**<br>
+<img src="https://skillicons.dev/icons?i=unreal,blender,ps,ai,ae,pr,figma&perline=12" alt="Unreal Engine, Blender, Photoshop, Illustrator, After Effects, Premiere Pro, Figma">
+
+<details>
+<summary><b>Everything else I've used</b></summary>
+<br>
+
+- **Code:** PowerShell, Flutter, Bootstrap, MUI, Socket.io, Anaconda
+- **Data and cloud:** Firebase, MongoDB, MySQL, Docker, AWS, Azure, Heroku
+- **Hardware and vision:** Arduino, OpenCV, MediaPipe
+- **Design and 3D:** Maya, InDesign, Lightroom, Audition, Framer, Canva
+
+</details>
+
+### Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Dineth2006&hide_border=true&background=0D1117&ring=FF5A47&fire=FF5A47&currStreakLabel=FF5A47&stroke=3D444D&currStreakNum=F0F6FC&sideNums=F0F6FC&sideLabels=9198A1&dates=9198A1">
+  <img src="https://streak-stats.demolab.com/?user=Dineth2006&hide_border=true&background=FFFFFF&ring=D5321F&fire=D5321F&currStreakLabel=D5321F&stroke=C4CCD4&currStreakNum=1F2328&sideNums=1F2328&sideLabels=59636E&dates=59636E" alt="GitHub contribution streak">
+</picture>
+
+### Say hi
+
+Want to talk about AI agents, a project, 3D or games? Email is the best way to reach me, and on Discord I'm `dineth_indusara`. I'm also learning Japanese little by little, so こんにちは works too.
+
+<a href="mailto:rhbdinethindusara@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/email-dark.svg"><img src="assets/social/email-light.svg" alt="Email me"></picture></a>
+<a href="https://www.linkedin.com/in/r-h-b-dineth-indusara-0471a2261"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/linkedin-dark.svg"><img src="assets/social/linkedin-light.svg" alt="LinkedIn"></picture></a>
+<a href="https://www.youtube.com/@dnitro4224"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/youtube-dark.svg"><img src="assets/social/youtube-light.svg" alt="YouTube"></picture></a>
+<a href="https://instagram.com/dnitro_21"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/instagram-dark.svg"><img src="assets/social/instagram-light.svg" alt="Instagram"></picture></a>
+<a href="https://www.reddit.com/user/Dineth-Indusara/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/reddit-dark.svg"><img src="assets/social/reddit-light.svg" alt="Reddit"></picture></a>
+<a href="https://pinterest.com/rhbdineth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/pinterest-dark.svg"><img src="assets/social/pinterest-light.svg" alt="Pinterest"></picture></a>
+<a href="https://twitch.tv/dineth_indusara"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/twitch-dark.svg"><img src="assets/social/twitch-light.svg" alt="Twitch"></picture></a>
