@@ -77,3 +77,4 @@ Want to talk about AI agents, a project, 3D or games? Email is the best way to r
 <a href="https://www.reddit.com/user/Dineth-Indusara/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/reddit-dark.svg"><img src="assets/social/reddit-light.svg" alt="Reddit"></picture></a>
 <a href="https://pinterest.com/rhbdineth"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/pinterest-dark.svg"><img src="assets/social/pinterest-light.svg" alt="Pinterest"></picture></a>
 <a href="https://twitch.tv/dineth_indusara"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/twitch-dark.svg"><img src="assets/social/twitch-light.svg" alt="Twitch"></picture></a>
+<a href="https://open.spotify.com/user/31ddbexabqrzij4fwiq634wknxtm"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/social/spotify-dark.svg"><img src="assets/social/spotify-light.svg" alt="Spotify"></picture></a>
