@@ -11,7 +11,7 @@ IT undergraduate at **SLIIT**, specialising in **Artificial Intelligence**. I st
 
 **Try them:** [Wayline live](https://project-wayline.vercel.app) · [Play Imposter Game](https://citycats-imposter-game.vercel.app) · [Download GrabIt](https://github.com/Dineth2006/grabit/releases/latest)
 
-<sub>Wayline was a group project. I built the whole web platform, and my teammates built the IoT hardware.</sub>
+
 
 ### Toolbox
 
