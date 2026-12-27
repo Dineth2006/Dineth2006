@@ -16,18 +16,40 @@ IT undergraduate at **SLIIT**, specialising in **Artificial Intelligence**. I st
 ### Toolbox
 
 **Code**<br>
-<img src="https://skillicons.dev/icons?i=py,cpp,ts,js,html,css,react,nextjs,nodejs,express,tailwind,sass&perline=12" alt="Python, C++, TypeScript, JavaScript, HTML, CSS, React, Next.js, Node.js, Express, Tailwind CSS, Sass">
+<img src="assets/tools/py.svg" width="44" alt="Python" title="Python">
+<img src="assets/tools/c.svg" width="44" alt="C" title="C">
+<img src="assets/tools/cpp.svg" width="44" alt="C++" title="C++">
+<img src="assets/tools/delphi.svg" width="44" alt="Delphi (RAD Studio)" title="Delphi (RAD Studio)">
+<img src="assets/tools/ts.svg" width="44" alt="TypeScript" title="TypeScript">
+<img src="assets/tools/js.svg" width="44" alt="JavaScript" title="JavaScript">
+<img src="assets/tools/html.svg" width="44" alt="HTML" title="HTML">
+<img src="assets/tools/css.svg" width="44" alt="CSS" title="CSS">
+<img src="assets/tools/react.svg" width="44" alt="React" title="React">
+<img src="assets/tools/nextjs.svg" width="44" alt="Next.js" title="Next.js">
+<img src="assets/tools/nodejs.svg" width="44" alt="Node.js" title="Node.js">
+<img src="assets/tools/express.svg" width="44" alt="Express" title="Express">
+<img src="assets/tools/tailwind.svg" width="44" alt="Tailwind CSS" title="Tailwind CSS">
+<img src="assets/tools/sass.svg" width="44" alt="Sass" title="Sass">
+<img src="assets/tools/docker.svg" width="44" alt="Docker" title="Docker">
+<img src="assets/tools/arduino.svg" width="44" alt="Arduino" title="Arduino">
 
 **Design and 3D**<br>
-<img src="https://skillicons.dev/icons?i=unreal,blender,ps,ai,ae,pr,figma&perline=12" alt="Unreal Engine, Blender, Photoshop, Illustrator, After Effects, Premiere Pro, Figma">
+<img src="assets/tools/unreal.svg" width="44" alt="Unreal Engine" title="Unreal Engine">
+<img src="assets/tools/blender.svg" width="44" alt="Blender" title="Blender">
+<img src="assets/tools/ps.svg" width="44" alt="Photoshop" title="Photoshop">
+<img src="assets/tools/ai.svg" width="44" alt="Illustrator" title="Illustrator">
+<img src="assets/tools/ae.svg" width="44" alt="After Effects" title="After Effects">
+<img src="assets/tools/pr.svg" width="44" alt="Premiere Pro" title="Premiere Pro">
+<img src="assets/tools/davinciresolve.svg" width="44" alt="DaVinci Resolve" title="DaVinci Resolve">
+<img src="assets/tools/figma.svg" width="44" alt="Figma" title="Figma">
 
 <details>
 <summary><b>Everything else I've used</b></summary>
 <br>
 
 - **Code:** PowerShell, Flutter, Bootstrap, MUI, Socket.io, Anaconda
-- **Data and cloud:** Firebase, MongoDB, MySQL, Docker, AWS, Azure, Heroku
-- **Hardware and vision:** Arduino, OpenCV, MediaPipe
+- **Data and cloud:** Firebase, MongoDB, MySQL, AWS, Azure, Heroku
+- **Vision:** OpenCV, MediaPipe
 - **Design and 3D:** Maya, InDesign, Lightroom, Audition, Framer, Canva
 
 </details>
